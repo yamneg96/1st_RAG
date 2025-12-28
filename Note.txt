@@ -1,0 +1,11 @@
+Production level RAGs need : Observability, loggin, retries, throttling and ratelimiting.
+Ingest (🌐 : inndex.com) : is a Python framework for data scientists to quickly build data apps and dashboards with minimal web development knowledge
+It is also used to (orchestrate) meaning manage and organize all of the steps that are happening inside of your AI Application.
+
+Necessary Tools : Python, Streamlit, Qdrant, Inngest, LlamaIndex(ingesting PDFs), OpenAI(for AI Components)
+
+
+We also need a vector database : to store all of our data in a vetor format.(🌐 : Qdrant.tech)
+
+LlamaIndex: allow us to actually load in a PDF and then to parse the PDF and essentially and turn it into something that we can pass to quadrant(which is local vector databse.)
+
